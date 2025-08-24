@@ -1,0 +1,5 @@
+# Requirements for FlySky Reservations
+# Python 3.8 or higher
+
+# External libraries
+pyinstaller
